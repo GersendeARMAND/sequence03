@@ -1,3 +1,4 @@
+# Tickets d'algorithmique -- séries 1 à 5
 
 **Méthode pour chaque ticket :** 
 1. Reformuler : qu'est-ce-qui entre, qu'est-ce-qui sort ?
@@ -8,111 +9,122 @@
 
 ## Série 1 -- Variables, saisie, affichage
 
-* Bonjour. Demander son prénom à l'utilisateur et afficher "Bonjour" suivi du prénom.
+* Bonjour. Demander son prénom à l'utilisateur et afficher "Bonjour" suivi du prénom.  
     -> 1. Ce qui entre : prénom de l'utilisateur ; ce qui sort : "Bonjour + prénom"
 
     -> 2.
 
-    -> 3.   ALGORITHME Bonjour
-            VARIABLE
-                    Prénom : TEXTE
-            DEBUT
-                LIRE Prénom 
-                ECRIRE "Bonjour", Prénom
-            FIN 
+    -> 3.   
+    ALGORITHME Bonjour  
+    VARIABLE  
+        &emsp;Prénom : TEXTE  
+    DEBUT  
+        &emsp;LIRE Prénom  
+        &emsp;ECRIRE "Bonjour", Prénom  
+    FIN  
 
     -> 4.
 
-* Surface. Demander la longueur et la largeur d'une pièce, afficher sa surface.
+* Surface. Demander la longueur et la largeur d'une pièce, afficher sa surface.  
     -> 1. Ce qui entre : longueur et largeur d'une pièce ; ce qui sort : surface.
 
    -> 2. 
 
-   -> 3.    ALGORITHME Surface
-            VARIABLES
-                Longueur : REEL
-                Largeur : REEL
-                Surface : REEL
-            DEBUT
-                LIRE Longueur
-                LIRE Largeur
-                Surface <- Longueur * Largeur
-                ECRIRE Surface
-            FIN
+   -> 3.    
+    ALGORITHME Surface  
+    VARIABLES  
+        &emsp;Longueur : REEL  
+        &emsp;Largeur : REEL  
+        &emsp;Surface : REEL  
+    DEBUT  
+        &emsp;LIRE Longueur  
+        &emsp;LIRE Largeur  
+        &emsp;Surface <- Longueur * Largeur  
+        &emsp;ECRIRE Surface  
+    FIN  
+
     -> 4.
 
-* Echange. Deux variables a et b contiennent chacune un nombre saisi. Echanger leurs valeurs, puis les afficher.
+* Echange. Deux variables a et b contiennent chacune un nombre saisi. Echanger leurs valeurs, puis les afficher.  
     -> 1. Ce qui entre : deux variables ; ce qui sort : deux nombres ;
 
     -> 2.
 
-    -> 3.   ALGORITHME Echange
-            VARIABLES
-                a : REEL
-                b : REEL
-                c : REEL
-            DEBUT
-                c <- a
-                a <- b
-                b <- c
-                ECRIRE a 
-                ECRIRE b 
-            FIN
+    -> 3.   
+    ALGORITHME Echange  
+    VARIABLES  
+        &emsp;a : REEL  
+        &emsp;b : REEL  
+        &emsp;c : REEL  
+    DEBUT  
+        &emsp;c <- a  
+        &emsp;a <- b  
+        &emsp;b <- c  
+        &emsp;ECRIRE a   
+        &emsp;ECRIRE b  
+    FIN  
     -> 4.   
 
-* Durée de randonnée. Une durée est saisie en minutes. L'afficher en heures et minutes. Exemple : 135 donne "2 h 15 min".
+* Durée de randonnée. Une durée est saisie en minutes. L'afficher en heures et minutes. Exemple : 135 donne "2 h 15 min".  
     -> 1. Ce qui entre : durée en minutes ; ce qui sort : heures et minutes.
 
     -> 2.
 
-    -> 3.   ALGORITHME Durée de randonnée
-            VARIABLE
-                TotalMinutes : ENTIER
-                Heures : ENTIER
-                Minutes : ENTIER
-                Durée : TEXTE
-            DEBUT
-                LIRE Minutes
-                TotalMinutes DIV 60 = Heures
-                TotalMinutes MOD 60 = Minutes
-                Durée <- Heures, "h", Minutes, "min"
-                ECRIRE TotalMinutes donne "Durée"
-            FIN
+    -> 3.   
+    ALGORITHME Durée de randonnée  
+    VARIABLE  
+        &emsp;TotalMinutes : ENTIER  
+        &emsp;Heures : ENTIER  
+        &emsp;Minutes : ENTIER  
+        &emsp;Duree : TEXTE  
+    DEBUT  
+        &emsp;LIRE Minutes  
+        &emsp;Heures <- TotalMinutes DIV 60  
+        &emsp;Minutes <- TotalMinutes MOD 60  
+        &emsp;Duree <- Heures, "h", Minutes, "min"  
+        &emsp;ECRIRE TotalMinutes donne "Duree"  
+    FIN
+
     -> 4. 
 
-* Prix TTC. Demander un prix hors taxes et un taux de TVA en pourcentage. Afficher le montant de la taxe et le prix TTC.
+* Prix TTC. Demander un prix hors taxes et un taux de TVA en pourcentage. Afficher le montant de la taxe et le prix TTC.  
     -> 1. Ce qui entre : prix hors taxes et taux de TVA en pourcentage ; ce qui sort : la taxe et le prix TTC.
     -> 2. 
 
-    -> 3.   ALGORITHME Prix TTC
-            VARIABLES
-                prixHorsTaxes : REEL
-                tauxTVA : REEL
-                montantTVA : REEL
-                prixTTC : REEL
-            DEBUT
-                LIRE prixHorsTaxes
-                LIRE tauxTVA
-                montantTVA <- prixHorsTaxes * tauxTVA
-                prixTTC <- prixHorsTaxes + montantTVA
-                ECRIRE tauxTVA
-                ECRIRE prixTTC
-            FIN
-        -> 4.
+    -> 3.   
+    ALGORITHME Prix TTC  
+    VARIABLES  
+        &emsp;prixHorsTaxes : REEL  
+        &emsp;tauxTVA : REEL  
+        &emsp;montantTVA : REEL  
+        &emsp;prixTTC : REEL  
+    DEBUT  
+        &emsp;LIRE prixHorsTaxes  
+        &emsp;LIRE tauxTVA  
+        &emsp;montantTVA <- prixHorsTaxes * tauxTVA  
+        &emsp;prixTTC <- prixHorsTaxes + montantTVA  
+        &emsp;ECRIRE tauxTVA  
+        &emsp;ECRIRE prixTTC  
+    FIN  
 
-* Rendu de monnaie. Un montant entier en euros est saisi. Afficher le nombre minimal de billets de 10 €, de billets de 5 €, de pièces de 2 € et de pièces de 1 € pour le composer.
+    -> 4.
+
+* Rendu de monnaie. Un montant entier en euros est saisi. Afficher le nombre minimal de billets de 10 €, de billets de 5 €, de pièces de 2 € et de pièces de 1 € pour le composer.  
     -> 1. Ce qui entre : un montant entier en euros ; ce qui sort : le nombre minimal de billets de 10 €, le nombre minimal de billets de 5 €, le nombre minimal de pièces de 2 €, et le nombre minimal de pièces de 1 €.
 
     -> 2.
 
-    -> 3.   ALGORITHME Rendu de monnaie
-            VARIABLES
-                montantEnt : ENTIER
-                nbrmin10 : ENTIER
-                nbrmin5 : ENTIER
-                nbrmin2 : ENTIER
-                nbrmin1 : ENTIER
-            DEBUT
-                LIRE montantEnt
-            **PASSSS FINIIIIIIIIIIIIII**
-            FIN
+    -> 3.   
+    ALGORITHME Rendu de monnaie  
+    VARIABLES  
+        &emsp;montantEnt : ENTIER  
+        &emsp;nbrmin10 : ENTIER  
+        &emsp;nbrmin5 : ENTIER  
+        &emsp;nbrmin2 : ENTIER  
+        &emsp;nbrmin1 : ENTIER  
+    DEBUT  
+        &emsp;LIRE montantEnt  
+        &emsp;**PASSSS FINIIIIIIIIIIIIII**  
+    FIN  
+
+    -> 4.
