@@ -103,7 +103,7 @@
         &emsp;LIRE tauxTVA  
         &emsp;montantTVA <- prixHorsTaxes * tauxTVA  
         &emsp;prixTTC <- prixHorsTaxes + montantTVA  
-        &emsp;ECRIRE tauxTVA  
+        &emsp;ECRIRE montantTVA  
         &emsp;ECRIRE prixTTC  
     FIN  
 
@@ -118,13 +118,23 @@
     ALGORITHME Rendu de monnaie  
     VARIABLES  
         &emsp;montantEnt : ENTIER  
+        &emsp;reste : ENTIER  
         &emsp;nbrmin10 : ENTIER  
         &emsp;nbrmin5 : ENTIER  
         &emsp;nbrmin2 : ENTIER  
         &emsp;nbrmin1 : ENTIER  
     DEBUT  
         &emsp;LIRE montantEnt  
-        &emsp;**PASSSS FINIIIIIIIIIIIIII**  
+        &emsp;nbrmin10 <- montant DIV 10  
+        &emsp;reste <- montant MOD 10  
+        &emsp;nbrmin5 <- reste DIV 5  
+        &emsp;reste <- reste MOD 5  
+        &emsp;nbrmin2 <- reste DIV 2  
+        &emsp;nbrmin1 <- reste MOD 2  
+        &emsp;ECRIRE "Billet de 10 € : ", nbrmin10  
+        &emsp;ECRIRE "Billet de 5 € : ", nbrmin5  
+        &emsp;ECRIRE "Pièce de 2 € : ", nbrmin2  
+        &emsp;ECRIRE "Pièce de 1 € : ", nbrmin1  
     FIN  
 
     -> 4.

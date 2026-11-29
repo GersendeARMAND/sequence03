@@ -185,7 +185,7 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
         &emsp;LIRE tauxTVA  
         &emsp;montantTVA <- prixHorsTaxes * tauxTVA  
         &emsp;prixTTC <- prixHorsTaxes + montantTVA  
-        &emsp;ECRIRE tauxTVA  
+        &emsp;ECRIRE montantTVA  
         &emsp;ECRIRE prixTTC  
     FIN  
 
@@ -200,13 +200,23 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
     ALGORITHME Rendu de monnaie  
     VARIABLES  
         &emsp;montantEnt : ENTIER  
+        &emsp;reste : ENTIER  
         &emsp;nbrmin10 : ENTIER  
         &emsp;nbrmin5 : ENTIER  
         &emsp;nbrmin2 : ENTIER  
         &emsp;nbrmin1 : ENTIER  
     DEBUT  
         &emsp;LIRE montantEnt  
-        &emsp;**PASSSS FINIIIIIIIIIIIIII**  
+        &emsp;nbrmin10 <- montant DIV 10  
+        &emsp;reste <- montant MOD 10  
+        &emsp;nbrmin5 <- reste DIV 5  
+        &emsp;reste <- reste MOD 5  
+        &emsp;nbrmin2 <- reste DIV 2  
+        &emsp;nbrmin1 <- reste MOD 2  
+        &emsp;ECRIRE "Billet de 10 € : ", nbrmin10  
+        &emsp;ECRIRE "Billet de 5 € : ", nbrmin5  
+        &emsp;ECRIRE "Pièce de 2 € : ", nbrmin2  
+        &emsp;ECRIRE "Pièce de 1 € : ", nbrmin1  
     FIN  
 
     -> 4.
@@ -225,6 +235,7 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
         &emsp;majeur : ENTIER  
         &emsp;mineur : ENTIER  
     DEBUT  
+        &emsp;LIRE age
         &emsp;SI age >= 18 ALORS  
         &emsp;&emsp;ECRIRE "majeur"  
         &emsp;SINON  
@@ -242,13 +253,14 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
     -> 3.   
     ALGORITHME Parité  
     VARIABLES  
-        &emsp;unEntier : ENTIER  
-        &emsp;pair : ENTIER  
-        &emsp;impair : ENTIER  
+        &emsp;&emsp;unEntier : ENTIER  
     DEBUT  
-        &emsp;LIRE unENTIER  
-        &emsp;SI unEntier =  
-        &emsp;**PASSSS FINIIIIIIIIIIIIII**  
+        &emsp;&emsp;LIRE unENTIER  
+        &emsp;SI unEntier MOD 2 = 0 ALORS  
+        &emsp;&emsp;ECRIRE "pair"  
+        &emsp;SINON  
+        &emsp;&emsp;ECRIRE "impair"  
+        &emsp;FIN SI   
     FIN  
 
     -> 4.
@@ -261,13 +273,13 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
     -> 3.   
     ALGORITHME Le plus grand  
     VARIABLES  
-        &emsp;nombreUn : REEL  
-        &emsp;nombreDeux : REEL  
+    &emsp;&emsp;nombreUn : REEL  
+    &emsp;&emsp;nombreDeux : REEL  
     DEBUT  
-        &emsp;LIRE nombreUn  
-        &emsp;LIRE nombreDeux  
+    &emsp;&emsp;LIRE nombreUn  
+    &emsp;&emsp;LIRE nombreDeux  
     &emsp;SI nombreUn > nombreDeux ALORS  
-        &emsp;ECRIRE nombreUn  
+    &emsp;&emsp;ECRIRE nombreUn  
     &emsp;SINON nombreDeux  
     &emsp;FIN SI  
     FIN  
@@ -301,7 +313,7 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
         &emsp;&emsp;ECRIRE tarifsM12  
     &emsp;SINON SI âge >= 12 ET âge < 26 ALORS  
         &emsp;&emsp;ECRIRE tarif12_25  
-    &emsp;SINON SI âge >= 26 ET âge <64 ALORS  
+    &emsp;SINON SI âge >= 26 ET âge < 65 ALORS  
         &emsp;&emsp;ECRIRE tarif26_64  
     &emsp;SINON SI âge >= 65 ALORS  
         &emsp;&emsp;ECRIRE tarif65_Plus  
@@ -324,7 +336,7 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
         &emsp;&emsp;moyen : REEL  
         &emsp;&emsp;facile : REEL  
     DEBUT  
-        &emsp;SI durée_Heures > 6 OU denivele > 1000 ALORS  
+        &emsp;SI duree_Heures > 6 OU denivele > 1000 ALORS  
         &emsp;&emsp;ECRIRE difficile  
         &emsp;SINON SI duree_heures <= 3 ET denivele <= 300 ALORS  
         &emsp;&emsp;ECRIRE facile  
@@ -344,10 +356,8 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
     ALGORITHME Année bissextile  
     VARIABLES  
         &emsp;&emsp;une_annee : ENTIER  
-        &emsp;&emsp;anneeBissextile : BOOLEEN  
-        &emsp;&emsp;nombreEntier : ENTIER  
+        &emsp;&emsp;anneeBissextile : BOOLEEN   
     DEBUT  
-        &emsp;&emsp;nombreEntier <-  
         &emsp;&emsp;LIRE une_annee  
         &emsp;SI      une_annee MOD 4 = 0 ET une_annee MOD 100 = 0 ALORS  
         &emsp;&emsp;anneeBissextile <- FAUX  
@@ -355,7 +365,7 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
         &emsp;SINON SI une_annee MOD 4 = 0 ET une_annee MOD 100 > 0 OU < 0 ALORS  
         &emsp;&emsp;anneeBissextile <- VRAI  
         &emsp;&emsp;ECRIRE anneeBissextile  
-        &emsp;SINON SI une_annee MOD 4 = 0 ET une_annee MOD 100 = 0 ET une_année MOD 400 = 0  
+        &emsp;SINON SI une_annee MOD 4 = 0 ET une_annee MOD 100 = 0 OU une_année MOD 400 = 0  
         &emsp;&emsp;anneeBissextile <- VRAI  
         &emsp;&emsp;ECRIRE anneeBissextile  
         &emsp;FIN SI  
@@ -369,6 +379,33 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
     -> 2.
 
     -> 3.
+    ALGORITHME Remise et livraison  
+    VARIABLES  
+        &emsp;&emsp;panier : REEL  
+        &emsp;&emsp;remise : REEL  
+        &emsp;&emsp;montant_remise : REEL  
+        &emsp;&emsp;livraison : REEL  
+        &emsp;&emsp;total : REEL  
+    DEBUT  
+        &emsp;&emsp;LIRE panier  
+        &emsp;SI panier >= 100 ALORS  
+        &emsp;&emsp;panier <- panier * 0.10  
+        &emsp;SINON SI panier >= 50 ALORS  
+        &emsp;&emsp;panier <- panier * 0.05  
+        &emsp;SINON  
+        &emsp;&emsp;remise <- 0  
+        &emsp;FIN SI  
+        &emsp;&emsp;montant_remise <- panier - remise  
+        &emsp;SI montant_remise >= 80 ALORS  
+        &emsp;&emsp;livraison <- 0  
+        &emsp;SINON  
+        &emsp;&emsp;livraison <- 6  
+        &emsp;FIN SI  
+        &emsp;&emsp;total <- montant_remise + livraison  
+        &emsp;&emsp;ECRIRE "remise : ", remise, " €"  
+        &emsp;&emsp;ECRIRE "frais de livraison : ", livraison, " €"  
+        &emsp;&emsp;ECRIRE "total : ", total, " €"  
+    FIN  
 
     -> 4.
 
