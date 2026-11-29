@@ -591,16 +591,51 @@ Le geste d'une activité de mon ancien métier : conditionner des bocaux de cara
     -> 2.
 
     -> 3.   
+ALGORITHME Nombre premier  
+VARIABLES  
+        &emsp;&emsp;n, i : ENTIER  
+        &emsp;&emsp;estPremier : BOOLEEN  
+DEBUT  
+        &emsp;&emsp;ECRIRE "Saisir un entier supérieur à 1 :"  
+        &emsp;&emsp;LIRE n  
+        &emsp;&emsp;estPremier <- VRAI  
+        &emsp;POUR i allant de 2 à n - 1 Faire  
+        &emsp;SI n MOD i = 0 ALORS  
+        &emsp;&emsp;estPremier <- FAUX  
+        &emsp;FIN SI  
+        &emsp;FIN POUR  
+        &emsp;SI estPremier = VRAI ALORS  
+        &emsp;&emsp;ECRIRE n, " est un nombre premier"  
+        &emsp;SINON  
+        &emsp;&emsp;ECRIRE n, " n'est pas un nombre premier"  
+        &emsp;FIN SI  
+FIN  
 
     -> 4.
 
-* Triangle. Demander une hauteur, afficher un triangle d'étoiles : une étoile sur la preimère ligne, deux sur la deuxième et ainsi de suite.  
+* Triangle. Demander une hauteur, afficher un triangle d'étoiles : une étoile sur la première ligne, deux sur la deuxième et ainsi de suite.  
     -> 1. Ce qui entre : une hauteur ; ce qui sort : un triangle d'étoiles.
 
     -> 2.
 
     -> 3.
-
+    ALGORITHME Triangle  
+    VARIABLES  
+        &emsp;&emsp;hauteur : ENTIER  
+        &emsp;&emsp;ligne : ENTIER  
+        &emsp;&emsp;colonne : ENTIER  
+        &emsp;&emsp;texte_ligne : CHAINE  
+    DEBUT  
+        &emsp;&emsp;LIRE hauteur  
+        &emsp;POUR ligne allant de 1 à hauteur FAIRE  
+        &emsp;&emsp;texte_ligne <- ""  
+        &emsp;&emsp;POUR colonne de 1 à ligne FAIRE  
+        &emsp;&emsp;&emsp;texte_ligne <- texte_ligne + '*'  
+        &emsp;&emsp;FIN POUR  
+        &emsp;&emsp;ECRIRE texte_ligne  
+        &emsp;FIN POUR  
+    FIN  
+    
     -> 4.
 
 ## Série 4 -- Tableaux
