@@ -9,8 +9,8 @@
     ALGORITHME Majorité  
     VARIABLES  
         &emsp;age : ENTIER  
-        &emsp;majeur : ENTIER  
-        &emsp;mineur : ENTIER  
+        &emsp;majeur : TEXTE  
+        &emsp;mineur : TEXTE  
     DEBUT  
         &emsp;LIRE age
         &emsp;SI age >= 18 ALORS  
@@ -71,7 +71,7 @@
     -> 3.   
     ALGORITHME Tarif d'une sortie  
     VARIABLES  
-        &emsp;&emsp;âge : ENTIER  
+        &emsp;&emsp;age : ENTIER  
         &emsp;&emsp;moins12 : ENTIER  
         &emsp;&emsp;12_25 : ENTIER  
         &emsp;&emsp;26_64 : ENTIER  
@@ -86,13 +86,13 @@
         &emsp;&emsp;tarif26_64 <- 12  
         &emsp;&emsp;tarif65_Plus <- 7  
         &emsp;&emsp;LIRE âge  
-    &emsp;SI âge < 12 ALORS  
+    &emsp;SI age < 12 ALORS  
         &emsp;&emsp;ECRIRE tarifsM12  
-    &emsp;SINON SI âge >= 12 ET âge < 26 ALORS  
+    &emsp;SINON SI age >= 12 ET âge < 26 ALORS  
         &emsp;&emsp;ECRIRE tarif12_25  
-    &emsp;SINON SI âge >= 26 ET âge < 65 ALORS  
+    &emsp;SINON SI age >= 26 ET âge < 65 ALORS  
         &emsp;&emsp;ECRIRE tarif26_64  
-    &emsp;SINON SI âge >= 65 ALORS  
+    &emsp;SINON SI age >= 65 ALORS  
         &emsp;&emsp;ECRIRE tarif65_Plus  
     &emsp;FIN SI  
     FIN  
@@ -109,16 +109,16 @@
     VARIABLES  
         &emsp;&emsp;duree_Heures : REEL  
         &emsp;&emsp;denivele : REEL  
-        &emsp;&emsp;difficile : REEL  
-        &emsp;&emsp;moyen : REEL  
-        &emsp;&emsp;facile : REEL  
+        &emsp;&emsp;difficile : TEXTE  
+        &emsp;&emsp;moyen : TEXTE  
+        &emsp;&emsp;facile : TEXTE  
     DEBUT  
         &emsp;SI duree_Heures > 6 OU denivele > 1000 ALORS  
-        &emsp;&emsp;ECRIRE difficile  
+        &emsp;&emsp;ECRIRE "difficile"  
         &emsp;SINON SI duree_heures <= 3 ET denivele <= 300 ALORS  
-        &emsp;&emsp;ECRIRE facile  
+        &emsp;&emsp;ECRIRE "facile"  
         &emsp;SINON  
-        &emsp;&emsp;ECRIRE moyen  
+        &emsp;&emsp;ECRIRE "moyen"  
         &emsp;FIN SI  
     FIN  
     
@@ -136,7 +136,7 @@
         &emsp;&emsp;anneeBissextile : BOOLEEN   
     DEBUT  
         &emsp;&emsp;LIRE une_annee  
-        &emsp;SI      une_annee MOD 4 = 0 ET une_annee MOD 100 = 0 ALORS  
+        &emsp;SI une_annee MOD 4 = 0 ET une_annee MOD 100 = 0 ALORS  
         &emsp;&emsp;anneeBissextile <- FAUX  
         &emsp;&emsp;ECRIRE anneebissextile  
         &emsp;SINON SI une_annee MOD 4 = 0 ET une_annee MOD 100 > 0 OU < 0 ALORS  
@@ -166,8 +166,10 @@
     DEBUT  
         &emsp;&emsp;LIRE panier  
         &emsp;SI panier >= 100 ALORS  
+        &emsp;&emsp;remise <- 0.10
         &emsp;&emsp;panier <- panier * 0.10  
         &emsp;SINON SI panier >= 50 ALORS  
+        &emsp;&emsp;remise <- 0.05
         &emsp;&emsp;panier <- panier * 0.05  
         &emsp;SINON  
         &emsp;&emsp;remise <- 0  
