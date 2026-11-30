@@ -57,6 +57,8 @@
         &emsp;b : REEL  
         &emsp;c : REEL  
     DEBUT  
+        &emsp;LIRE a
+        &emsp;LIRE b
         &emsp;c <- a  
         &emsp;a <- b  
         &emsp;b <- c  
@@ -78,7 +80,7 @@
         &emsp;Minutes : ENTIER  
         &emsp;Duree : TEXTE  
     DEBUT  
-        &emsp;LIRE Minutes  
+        &emsp;LIRE TotalMinutes  
         &emsp;Heures <- TotalMinutes DIV 60  
         &emsp;Minutes <- TotalMinutes MOD 60  
         &emsp;Duree <- Heures, "h", Minutes, "min"  

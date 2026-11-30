@@ -69,8 +69,7 @@
     -> 3.   
     ALGORITHME Saisie contrôlée  
     VARIABLES  
-        &emsp;&emsp;note : ENTIER  
-        &emsp;&emsp;note_valide : ENTIER  
+        &emsp;&emsp;note : ENTIER   
     DEBUT  
         &emsp;&emsp;LIRE note  
         &emsp;TANT QUE note < 0 OU note > 20 FAIRE  
@@ -91,22 +90,22 @@
     ALGORITHME Moyenne  
     VARIABLES  
         &emsp;&emsp;note : REEL  
-        &emsp;&emsp;nombre_de_notes : ENTIER  
+        &emsp;&emsp;nombreDeNotes : ENTIER  
         &emsp;&emsp;moyenne : REEL  
         &emsp;&emsp;somme : REEL  
     DEBUT  
         &emsp;&emsp;somme <- 0  
-        &emsp;&emsp;nombre_de_notes <- 0  
+        &emsp;&emsp;nombreDeNotes <- 0  
         &emsp;&emsp;LIRE note  
         &emsp;TANT QUE note <> -1 FAIRE  
         &emsp;&emsp;somme <- somme + note  
-        &emsp;&emsp;nombre_de_notes <- nombre_de_notes + 1  
+        &emsp;&emsp;nombreDeNotes <- nombreDeNotes + 1  
         &emsp;&emsp;ECRIRE "Entrez une autre note (-1 pour terminer)"  
         &emsp;&emsp;LIRE note  
         &emsp;FIN TANT QUE  
-        &emsp;SI nombre_de_notes > 0 ALORS  
-        &emsp;&emsp;moyenne <- somme / nombre_de_notes  
-        &emsp;&emsp;ECRIRE "nombre_de_notes : ", nombre_de_notes  
+        &emsp;SI nombreDeNotes > 0 ALORS  
+        &emsp;&emsp;moyenne <- somme / nombreDeNotes  
+        &emsp;&emsp;ECRIRE "nombreDeNotes : ", nombreDeNotes  
         &emsp;&emsp;ECRIRE "moyenne : ", moyenne  
         &emsp;SINON  
         &emsp;&emsp;ECRIRE "aucune note saisie"  

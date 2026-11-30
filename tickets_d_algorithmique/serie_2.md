@@ -107,15 +107,12 @@
     -> 3.   
     ALGORITHME Difficulté d'un sentier  
     VARIABLES  
-        &emsp;&emsp;duree_Heures : REEL  
-        &emsp;&emsp;denivele : REEL  
-        &emsp;&emsp;difficile : TEXTE  
-        &emsp;&emsp;moyen : TEXTE  
-        &emsp;&emsp;facile : TEXTE  
+        &emsp;&emsp;dureeHeures : REEL  
+        &emsp;&emsp;denivele : REEL   
     DEBUT  
-        &emsp;SI duree_Heures > 6 OU denivele > 1000 ALORS  
+        &emsp;SI dureeHeures > 6 OU denivele > 1000 ALORS  
         &emsp;&emsp;ECRIRE "difficile"  
-        &emsp;SINON SI duree_heures <= 3 ET denivele <= 300 ALORS  
+        &emsp;SINON SI dureeHeures <= 3 ET denivele <= 300 ALORS  
         &emsp;&emsp;ECRIRE "facile"  
         &emsp;SINON  
         &emsp;&emsp;ECRIRE "moyen"  
