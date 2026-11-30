@@ -125,8 +125,8 @@
         &emsp;nbrmin1 : ENTIER  
     DEBUT  
         &emsp;LIRE montantEnt  
-        &emsp;nbrmin10 <- montant DIV 10  
-        &emsp;reste <- montant MOD 10  
+        &emsp;nbrmin10 <- montantEnt DIV 10  
+        &emsp;reste <- montantEnt MOD 10  
         &emsp;nbrmin5 <- reste DIV 5  
         &emsp;reste <- reste MOD 5  
         &emsp;nbrmin2 <- reste DIV 2  
